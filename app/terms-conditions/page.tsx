@@ -96,10 +96,10 @@ export default function TermsConditions() {
               5. Precio y forma de pago
             </h2>
             <p>
-              El precio de la mentoría es de <strong>2.500 € más el IVA correspondiente</strong>,
-              igual para todos los clientes. Se paga en dos plazos de 1.250 € (más IVA): el primero
-              al firmar el contrato y el segundo después de la cuarta sesión. Cada pago se factura
-              por separado.
+              El precio de la mentoría es de <strong>1.500 € más el IVA correspondiente</strong>,
+              igual para todos los clientes. Se paga en dos plazos de 750 € (más IVA): el primero al
+              firmar el contrato y el segundo después de la cuarta sesión. Cada pago se factura por
+              separado.
             </p>
           </section>
 
